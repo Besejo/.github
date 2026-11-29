@@ -2,6 +2,7 @@
  **Besejo.**
 
 Welkom!
+
 I have written so much content, ideas and solutions. 
 My name is Wes Boriglione and Besejo is our company.
 The software we developed is versitaile...and also difficalt to understand at first.
@@ -14,6 +15,10 @@ Check it out!
 ps. i wrote and adjusted in untill perfection in claude. 
 
 I will keep it short, so here is a sneakpeak... its the architecture.
+
+
+
+
 
 **Besejo.**
 **BEWEEG**. architecture
