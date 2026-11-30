@@ -14,6 +14,8 @@ The means is BEWEEG."
 
 
 **The Core Value Proposition**
+
+
 BEWEEG. detects problems BEFORE they become crises
 and personalizes solutions based on who you actually are 
 not what you think you should be.
@@ -22,8 +24,8 @@ not what you think you should be.
 
 **DRIVE**
 
-
 I want to give back what I have learned and the result to people.
+
 
 **THE PRODUCT**
 
