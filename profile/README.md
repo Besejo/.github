@@ -16,7 +16,6 @@ The means is BEWEEG."
 I want to give back what I have learned and the result to people.
 
 **THE PRODUCT**
-Product-logica
 
 **Insight**
 Who you are (not what you think you are)
