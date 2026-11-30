@@ -6,9 +6,7 @@ Our ecosystem
 Movement as resource.
 
 Welcome!
-My name is Wes Boriglione and this is Besejo.
 
-**MY WHY**
 I realized that the problem doesn't lie with someone else, but with myself. This concept emerged from what I needed to stop feeling this way. 
 I wanted to become stronger, and I noticed that I wasn't just getting physically stronger, but especially mentally. 
 What I have learned and gained from it—feeling strong and being myself—I want to give back to people. 
@@ -104,6 +102,10 @@ not what you think you should be.
 BEWEEG. sells prevention. "We see it coming. We stop it."
 
  **Besejo.**
+
+ Greetings,
+
+ Wes Boriglione
 
 
 
