@@ -2,13 +2,13 @@
 
 Our ecosystem 
 
-**BEWEEG.** 
+**BEWEEG.**  
 Movement as resource.
 
 Welcome!
 My name is Wes Boriglione and this is Besejo.
 
-**MY WHY **
+**MY WHY**
 I realized that the problem doesn't lie with someone else, but with myself. This concept emerged from what I needed to stop feeling this way. 
 I wanted to become stronger, and I noticed that I wasn't just getting physically stronger, but especially mentally. 
 What I have learned and gained from it—feeling strong and being myself—I want to give back to people. 
@@ -18,7 +18,6 @@ The means is BEWEEG."
 Starting point · started moving on my own → insight
 Experience · fitness · people · groups · target groups
 Who I am · "I want to give back what I have learned and the result to people"
-
 
 **THE PRODUCT**
 Product-logica
