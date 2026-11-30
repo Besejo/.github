@@ -13,36 +13,10 @@ What I have learned and gained from it—feeling strong and being myself—I wan
 The means is BEWEEG."
 
 **DRIVE**
-Starting point · started moving on my own → insight
-Experience · fitness · people · groups · target groups
-Who I am · "I want to give back what I have learned and the result to people"
+I want to give back what I have learned and the result to people.
 
 **THE PRODUCT**
 Product-logica
-
-Target group criteria:
-Can (potential)
-Will (intrinsic)
-Don't know how (seeks help)
-Makes their own choice (no "musts")
-
-**VALUE · money is not drive**
-Money is not my drive. I buy something because I want it and think it is worth it. I accept the amount and don't have an opinion about it. I think it is worth it. That is how I have positioned my products as well.
-
-**PRICE · value anchor · non-selection criterion**
-Price is important because it stands for something and provides value to people. For my target audience, price certainly matters, but it is not the reason they choose us. They choose us because it suits them.
-
-**BRAND / METHOD · MATCH is everything**
-For me, it is all about the MATCH. This is the start. If we don't match as people, we can never live up to what we stand for: consistently keeping moving forward.
-
-Match position:
-
-Match = BEWEEG. as total
-Recurring everywhere: communications · vision · people · training
-Match is start · not finish
-
-**MATCHING MECHANIC**
-To achieve this, I always have a conversation with people. An introduction to see who you are, what you want, why you want it, and whether you fit in with BEWEEG. This is enjoyable to do, because you know whether you can make a difference or not.
 
 **Insight**
 Who you are (not what you think you are)
