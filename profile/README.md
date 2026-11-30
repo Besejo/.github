@@ -12,59 +12,6 @@ I wanted to become stronger, and I noticed that I wasn't just getting physically
 What I have learned and gained from it—feeling strong and being myself—I want to give back to people. 
 The means is BEWEEG."
 
-**DRIVE**
-
-I want to give back what I have learned and the result to people.
-
-**THE PRODUCT**
-
-**Insight**
-Who you are (not what you think you are)
-Where you burn out and why
-What you need to stay sustainable
-Where your team exits (for companies)
-Who's heading for crisis (for schools)
-
-**Action**
-Targeted intervention (not "more exercise," but "you need autonomy, ask for it")
-Early intervention (week 2-4 signal, not week 12 crisis)
-Team adjustments (role change, workload reduction, peer support)
-Consistent coaching (Spiegel + Preventie = data-driven)
-
-**Result**
-More people IN movement, LONGER
-Less burnout (prevention works)
-Better fit hiring (less turnover)
-Better team dynamics (everyone understands everyone)
-Fewer mental health crises (early detection)
-
-**For who?**
-
-**For Individuals**
-✓ "I want to move but can't do it alone" → Monthly accountability (Spiegel check-in)
-✓ "I don't know what I actually need" → Canon shows the answer
-✓ "I always start then stop" → Preventie signal catches the decline before you quit
-✓ "I feel guilty quitting" → No, you weren't ready. Next time, different.
-
-**For Companies**
-✓ "My best people leave without warning" → Preventie detects it week 2-4 (before crisis)
-✓ "I don't know who's burning out" → Dashboard shows: energy declining, mood declining, turnover risk 60%
-✓ "I can't personalize intervention" → Route is built for this person: workload adjust, role shift, coaching
-✓ "Team dynamics are bad, why?" → Canon makes clear: this type needs autonomy, this type needs structure, conflict comes from not understanding each other
-
-**For Schools**
-✓ "My students are sad but I miss it" → Preventie flag: declining mood detected, counselor check-in
-✓ "I don't know who's really in crisis" → Data trend: 40% of year group showing declining mood, prioritize counselor there
-✓ "Kids hide mental health because of shame" → Canon for everyone = it's normal, not just "troubled" kids
-✓ "I have no identity/movement program" → Heroes peer-led + Canvas = identity formation
-
-**For Recruiters**
-✓ "I hire people who don't fit teams" → Canon match prevents 30-40% bad hires
-✓ "I waste time on wrong candidates" → Canon filter: only interview personality-fit candidates
-
-**For Insurers**
-✓ "Mental health claims rising 15-20% yearly" → BEWEEG. preventie catches 5-10% early
-✓ "I don't know who will need expensive care" → Data model predicts burnout/breakdown risk
 
 **The Core Value Proposition**
 BEWEEG. detects problems BEFORE they become crises
@@ -73,7 +20,80 @@ not what you think you should be.
 
 
 
-BEWEEG. sells prevention. "We see it coming. We stop it."
+**DRIVE**
+
+
+I want to give back what I have learned and the result to people.
+
+**THE PRODUCT**
+
+
+
+**Insight**
+Who you are (not what you think you are)
+Where you burn out and why
+What you need to stay sustainable
+Where your team exits (for companies)
+Who's heading for crisis (for schools)
+
+
+
+**Action**
+Targeted intervention (not "more exercise," but "you need autonomy, ask for it")
+Early intervention (week 2-4 signal, not week 12 crisis)
+Team adjustments (role change, workload reduction, peer support)
+Consistent coaching (Spiegel + Preventie = data-driven)
+
+
+
+**Result**
+More people IN movement, LONGER
+Less burnout (prevention works)
+Better fit hiring (less turnover)
+Better team dynamics (everyone understands everyone)
+Fewer mental health crises (early detection)
+
+
+
+**For who?**
+
+
+
+**For Individuals**
+✓ "I want to move but can't do it alone" → Monthly accountability (Spiegel check-in)
+✓ "I don't know what I actually need" → Canon shows the answer
+✓ "I always start then stop" → Preventie signal catches the decline before you quit
+✓ "I feel guilty quitting" → No, you weren't ready. Next time, different.
+
+
+
+**For Companies**
+✓ "My best people leave without warning" → Preventie detects it week 2-4 (before crisis)
+✓ "I don't know who's burning out" → Dashboard shows: energy declining, mood declining, turnover risk 60%
+✓ "I can't personalize intervention" → Route is built for this person: workload adjust, role shift, coaching
+✓ "Team dynamics are bad, why?" → Canon makes clear: this type needs autonomy, this type needs structure, conflict comes from not understanding each other
+
+
+
+**For Schools**
+✓ "My students are sad but I miss it" → Preventie flag: declining mood detected, counselor check-in
+✓ "I don't know who's really in crisis" → Data trend: 40% of year group showing declining mood, prioritize counselor there
+✓ "Kids hide mental health because of shame" → Canon for everyone = it's normal, not just "troubled" kids
+✓ "I have no identity/movement program" → Heroes peer-led + Canvas = identity formation
+
+
+
+**For Recruiters**
+✓ "I hire people who don't fit teams" → Canon match prevents 30-40% bad hires
+✓ "I waste time on wrong candidates" → Canon filter: only interview personality-fit candidates
+
+
+
+**For Insurers**
+✓ "Mental health claims rising 15-20% yearly" → BEWEEG. preventie catches 5-10% early
+✓ "I don't know who will need expensive care" → Data model predicts burnout/breakdown risk
+
+
 
  **Besejo.**
 
