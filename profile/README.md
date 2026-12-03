@@ -1,108 +1,41 @@
-**Besejo.**
+# Besejo
 
-Our ecosystem 
+## BEWEEG™ — Movement is a resource.
 
-**BEWEEG.**  
-Movement as resource.
+Besejo is developing **BEWEEG™**, a movement- and data-informed platform intended to help people understand their needs, notice meaningful patterns and explore personal, sustainable ways forward.
 
-Welcome!
+People are not interchangeable. BEWEEG is built around the idea that insight and support should reflect a person’s context, goals and lived experience—not rely only on generic advice.
 
-I realized that the problem doesn't lie with someone else, but with myself. This concept emerged from what I needed to stop feeling this way. 
-I wanted to become stronger, and I noticed that I wasn't just getting physically stronger, but especially mentally. 
-What I have learned and gained from it—feeling strong and being myself—I want to give back to people. 
-The means is BEWEEG."
+## The BEWEEG approach
 
+- **Insight:** make personal patterns and context easier to reflect on.
+- **Awareness:** notice relevant changes over time.
+- **Action:** explore practical next steps suited to the individual and situation.
+- **Sustainability:** support forms of movement and wellbeing that can work over time.
 
-**The Core Value Proposition**
+BEWEEG is a developing product. Features, evidence and intended uses will be described as they are validated and released. BEWEEG does not provide medical diagnosis or treatment and is not a substitute for professional care.
 
+## Product direction
 
-BEWEEG. detects problems BEFORE they become crises
-and personalizes solutions based on who you actually are 
-not what you think you should be.
+BEWEEG is being developed with individuals in mind, with possible future applications for organizations such as companies and schools. These uses are subject to validation, privacy review and appropriate safeguards. Sensitive data about health, employees or students should not be collected or used without a defined purpose, suitable safeguards and a lawful basis.
 
+## About Besejo
 
+Besejo is the organization behind BEWEEG.
 
-**DRIVE**
+- **Product:** BEWEEG™
+- **Creator:** Wes Boriglione
+- **Organization:** Besejo
 
-I want to give back what I have learned and the result to people.
+## Intellectual property and licensing
 
+Copyright © 2026 Wes Boriglione. This notice records the stated creator attribution; it is not, on its own, proof of ownership or an assignment of rights to Besejo. Ownership can depend on employment, contractor, contributor and other agreements.
 
-**THE PRODUCT**
+**Trademark notice:** Besejo and BEWEEG are claimed names. The ™ symbol does not mean that either name is registered as a trademark. A repository license does not grant trademark rights.
 
+The `LICENSE` in this repository is GPL-3.0 and applies to this repository as stated by that license. It does not automatically license other Besejo repositories, the BEWEEG service, or third-party materials. See [`LICENSING-PROPOSAL.md`](LICENSING-PROPOSAL.md) for options to consider before licensing the core product.
 
+---
 
-**Insight**
-Who you are (not what you think you are)
-Where you burn out and why
-What you need to stay sustainable
-Where your team exits (for companies)
-Who's heading for crisis (for schools)
-
-
-
-**Action**
-Targeted intervention (not "more exercise," but "you need autonomy, ask for it")
-Early intervention (week 2-4 signal, not week 12 crisis)
-Team adjustments (role change, workload reduction, peer support)
-Consistent coaching (Spiegel + Preventie = data-driven)
-
-
-
-**Result**
-More people IN movement, LONGER
-Less burnout (prevention works)
-Better fit hiring (less turnover)
-Better team dynamics (everyone understands everyone)
-Fewer mental health crises (early detection)
-
-
-
-**For who?**
-
-
-
-**For Individuals**
-✓ "I want to move but can't do it alone" → Monthly accountability (Spiegel check-in)
-✓ "I don't know what I actually need" → Canon shows the answer
-✓ "I always start then stop" → Preventie signal catches the decline before you quit
-✓ "I feel guilty quitting" → No, you weren't ready. Next time, different.
-
-
-
-**For Companies**
-✓ "My best people leave without warning" → Preventie detects it week 2-4 (before crisis)
-✓ "I don't know who's burning out" → Dashboard shows: energy declining, mood declining, turnover risk 60%
-✓ "I can't personalize intervention" → Route is built for this person: workload adjust, role shift, coaching
-✓ "Team dynamics are bad, why?" → Canon makes clear: this type needs autonomy, this type needs structure, conflict comes from not understanding each other
-
-
-
-**For Schools**
-✓ "My students are sad but I miss it" → Preventie flag: declining mood detected, counselor check-in
-✓ "I don't know who's really in crisis" → Data trend: 40% of year group showing declining mood, prioritize counselor there
-✓ "Kids hide mental health because of shame" → Canon for everyone = it's normal, not just "troubled" kids
-✓ "I have no identity/movement program" → Heroes peer-led + Canvas = identity formation
-
-
-
-**For Recruiters**
-✓ "I hire people who don't fit teams" → Canon match prevents 30-40% bad hires
-✓ "I waste time on wrong candidates" → Canon filter: only interview personality-fit candidates
-
-
-
-**For Insurers**
-✓ "Mental health claims rising 15-20% yearly" → BEWEEG. preventie catches 5-10% early
-✓ "I don't know who will need expensive care" → Data model predicts burnout/breakdown risk
-
-
-
- **Besejo.**
-
- Greetings,
-
- Wes Boriglione
-
-
-
-
+**Besejo**  
+Created by Wes Boriglione
