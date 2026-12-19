@@ -34,7 +34,7 @@ Copyright © 2026 Wes Boriglione. Copyright notices identify a claimed author or
 
 ## Repository and licensing
 
-This repository contains Besejo organization-profile material. Its existing `LICENSE` file is GNU General Public License version 3 (GPL-3.0). That file should not be treated as the software license for other Besejo repositories or for the BEWEEG service. See [`LICENSING-PROPOSAL.md`](LICENSING-PROPOSAL.md) for a non-binding licensing recommendation. Review ownership, contributor rights and the intended distribution model before changing or applying a license.
+This repository contains Besejo organization-profile material. Its existing `LICENSE` file is GNU General Public License version 3 (GPL-3.0), and [`NOTICE`](NOTICE) states its copyright and scope. That file should not be treated as the software license for other Besejo repositories or for the BEWEEG service. See [`LICENSING-PROPOSAL.md`](LICENSING-PROPOSAL.md) for a non-binding licensing recommendation. Review ownership, contributor rights and the intended distribution model before changing or applying a license.
 
 ## Contact
 
