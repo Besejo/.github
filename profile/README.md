@@ -30,15 +30,19 @@ Besejo Play is a game platform for children, families, schools and teams, create
 
 All game art, characters, music and sound effects are original to Besejo Play. Progress stays on the player's own device; there are no accounts.
 
+## Besejo Agents
+
+Besejo Agents is a provider of agents that work from the chain (BE · SE · JO), created by **Wes Boriglione** and published by **Besejo**. Agents work without a language model: only the chain, the person and the source. They do not invent and do not command, and every answer names its source. Besejo Agents is in development.
+
 ## Ownership and attribution
 
 - **Creator and copyright holder:** Wes Boriglione
 - **Organization developing and publishing the product:** Besejo
-- **Products:** BEWEEG™ and Besejo Play
+- **Products:** BEWEEG™, Besejo Play and Besejo Agents
 
 Copyright © 2026 Wes Boriglione.
 
-Besejo, BEWEEG and Besejo Play are claimed names. The ™ symbol indicates claimed use and does not indicate registered trademark status.
+Besejo, BEWEEG, Besejo Play and Besejo Agents are claimed names. The ™ symbol indicates claimed use and does not indicate registered trademark status.
 
 Repository licensing is separate from authorship, ownership and trademark rights. The applicable license and written ownership or contributor agreements govern the relevant material.
 
