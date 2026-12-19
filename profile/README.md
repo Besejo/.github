@@ -20,17 +20,29 @@ BEWEEG is being developed for individuals and organizations. The first business 
 
 BEWEEG is a developing product and is not a medical device. It does not provide diagnosis or treatment and does not replace professional care.
 
+## Besejo Play — BE · SE · JO
+
+Besejo Play is a game platform for children, families, schools and teams, created by **Wes Boriglione** and published by **Besejo**. It runs in the browser on phones, tablets and computers, and players can play alone or together with a room code.
+
+- **BE · Make it yourself** — build and share your own things
+- **SE · Animals** — race, explore and build with animals
+- **JO · Move & grow** — move, dance, train and grow
+
+All game art, characters, music and sound effects are original to Besejo Play. Progress stays on the player's own device; there are no accounts.
+
 ## Ownership and attribution
 
 - **Creator and copyright holder:** Wes Boriglione
 - **Organization developing and publishing the product:** Besejo
-- **Product:** BEWEEG™
+- **Products:** BEWEEG™ and Besejo Play
 
 Copyright © 2026 Wes Boriglione.
 
-Besejo and BEWEEG are claimed names. The ™ symbol indicates claimed use and does not indicate registered trademark status.
+Besejo, BEWEEG and Besejo Play are claimed names. The ™ symbol indicates claimed use and does not indicate registered trademark status.
 
 Repository licensing is separate from authorship, ownership and trademark rights. The applicable license and written ownership or contributor agreements govern the relevant material.
+
+**Licenses per repository:** each Besejo repository states its own license. The GPL-3.0 license in the `.github` repository covers only these organization-profile texts; it does not cover BEWEEG, Besejo Play or any other Besejo product or repository.
 
 ## More information
 
