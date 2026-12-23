@@ -1,51 +1,37 @@
 # Besejo
 
-## BEWEEG™ — Movement is a resource.
+**Besejo ontwikkelt BEWEEG™ en Besejo Play. Bedacht en gemaakt door Wes Boriglione.**
 
-BEWEEG™ was created by **Wes Boriglione** and is developed and published by **Besejo**.
+[Website](https://besejo.com) · [Neem contact op](mailto:wes@beweegboutiquegym.nl)
 
-BEWEEG is a movement- and data-informed platform that helps people understand their own context, notice meaningful patterns and explore sustainable ways forward.
+## BEWEEG™
 
-## The approach
+Beweging is een bron. BEWEEG laat je zien hoe je beweegt, wat er verandert en wat bij jou past. Je eigen gegevens zijn het startpunt, niet een algemeen advies.
 
-- Personal insight before generic advice
-- Movement and data as resources for understanding
-- People as the source of their own context
-- Transparent recombination instead of detached claims
-- Sustainable progress rather than crisis-driven framing
+- **Persoonlijk:** wat je ziet, komt uit wat je zelf hebt ingevuld en gedaan.
+- **Op tijd:** veranderingen worden zichtbaar voordat ze een probleem zijn.
+- **Vol te houden:** beweging die past bij de persoon en het moment.
 
-## Product direction
+### Voor bedrijven
 
-BEWEEG is being developed for individuals and organizations. The first business direction includes pilots with companies, while the same underlying architecture can later support schools and individual users.
+BEWEEG is in ontwikkeling. We zoeken bedrijven die mee willen doen aan een pilot.
 
-BEWEEG is a developing product and is not a medical device. It does not provide diagnosis or treatment and does not replace professional care.
+**[Vraag een gesprek van 20 minuten aan](mailto:wes@beweegboutiquegym.nl?subject=Pilot%20BEWEEG)**
 
-## Besejo Play — BE · SE · JO
+## Besejo Play
 
-Besejo Play is a game platform for children, families, schools and teams, created by **Wes Boriglione** and published by **Besejo**. It runs in the browser on phones, tablets and computers, and players can play alone or together with a room code.
+Een spelplatform voor kinderen, gezinnen, scholen en teams. Je speelt in de browser, alleen of samen met een kamercode. Een account is niet nodig en je voortgang blijft op je eigen apparaat.
 
-- **BE · Make it yourself** — build and share your own things
-- **SE · Animals** — race, explore and build with animals
-- **JO · Move & grow** — move, dance, train and grow
+- **BE:** zelf maken
+- **SE:** dieren
+- **JO:** bewegen en groeien
 
-All game art, characters, music and sound effects are original to Besejo Play. Progress stays on the player's own device; there are no accounts.
+## Goed om te weten
 
-## Ownership and attribution
+BEWEEG is geen medisch hulpmiddel. Het stelt geen diagnose en vervangt geen zorgverlener.
 
-- **Creator and copyright holder:** Wes Boriglione
-- **Organization developing and publishing the product:** Besejo
-- **Products:** BEWEEG™ and Besejo Play
+---
 
-Copyright © 2026 Wes Boriglione.
+**In English:** Besejo develops BEWEEG™, a movement and data platform that starts from the person's own context, and Besejo Play, a browser game platform for children, families, schools and teams. BEWEEG is in development and open to company pilots. It is not a medical device.
 
-Besejo, BEWEEG and Besejo Play are claimed names. The ™ symbol indicates claimed use and does not indicate registered trademark status.
-
-Repository licensing is separate from authorship, ownership and trademark rights. The applicable license and written ownership or contributor agreements govern the relevant material.
-
-**Licenses per repository:** each Besejo repository states its own license. The GPL-3.0 license in the `.github` repository covers only these organization-profile texts; it does not cover BEWEEG, Besejo Play or any other Besejo product or repository.
-
-## More information
-
-Visit [Besejo](https://github.com/Besejo) for the organization profile and repositories.
-
-© 2026 Wes Boriglione. Developed under the Besejo organization.
+<sub>© 2026 Wes Boriglione. BEWEEG en Besejo Play worden ontwikkeld en uitgegeven door Besejo. ™ geeft geclaimd gebruik aan, geen geregistreerd merk. Elke repository heeft een eigen licentie. De GPL-3.0-licentie in de repository <code>.github</code> geldt alleen voor deze profielteksten.</sub>
